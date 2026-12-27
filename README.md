@@ -1,17 +1,19 @@
 <div align="center">
 
-<img src="assets/dog.svg" alt="A small dog trotting along" width="600"/>
+<img src="assets/dog.svg" alt="A small dog wagging its tail" width="150" align="right"/>
 
-<img src="assets/header.gif" alt="Hi, I'm Gauri. AI engineer, MS in AI at Northeastern, Boston." width="100%"/>
+<img src="assets/header.gif" alt="Hi, I'm Gauri" width="78%" align="left"/>
 
-<a href="https://github.com/GauriSP10"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=48&lines=I+build+ML+systems+that+survive+production;80%25+faster+APIs.+327%2C000%2B+records+migrated%2C+zero+loss;Conversational+AI+for+25k%2B+daily+chats;30%2C000%2B+downloads+on+an+open-source+PyPI+library" alt="Typing animation: what I do" /></a>
+<br clear="all"/>
+
+<a href="https://github.com/GauriSP10"><img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=22&duration=3200&pause=900&color=F9A8D4&center=true&vCenter=true&width=760&height=48&lines=I+build+ML+systems+that+survive+production;80%25+faster+APIs.+327%2C000%2B+records+migrated%2C+zero+loss;Conversational+AI+for+25k%2B+daily+chats;30%2C000%2B+downloads+on+an+open-source+PyPI+library" alt="What I do" /></a>
 
 <br/>
 
-<a href="mailto:gprabhakar1820@gmail.com">Email</a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/gauri-prabhakar">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://gauri-prabhakar.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-<a href="https://pypi.org/project/streamlit-login-auth-ui/">PyPI</a>
+<a href="mailto:gprabhakar1820@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Email"/></a>&nbsp;&nbsp;
+<a href="https://linkedin.com/in/gauri-prabhakar"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="https://gauri-prabhakar.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="44" alt="Portfolio"/></a>&nbsp;&nbsp;
+<a href="https://pypi.org/project/streamlit-login-auth-ui/"><img src="https://skillicons.dev/icons?i=pypi" width="44" alt="PyPI"/></a>
 
 <sub>Boston, MA &nbsp;·&nbsp; open to full-time roles after May 2027</sub>
 
@@ -81,6 +83,14 @@
 </div>
 
 <sub>Also: Ray RLlib, LangChain, HuggingFace, CUDA, RabbitMQ, Apigee, Pinecone, Streamlit, Playwright, Vitest.</sub>
+
+## Contributions
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/40c463/GauriSP10" alt="GitHub contribution graph" width="100%"/>
+
+</div>
 
 ## Let's talk
 
