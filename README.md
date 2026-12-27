@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Hi, I'm Gauri. AI engineer, MS in AI at Northeastern, Boston." width="100%"/>
+<img src="assets/header.gif" alt="Hi, I'm Gauri. AI engineer, MS in AI at Northeastern, Boston." width="100%"/>
 
-<a href="https://github.com/GauriSP10"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=48&lines=I+build+ML+systems+that+survive+production;80%25+faster+APIs.+327%2C000%2B+records+migrated%2C+zero+loss;Conversational+AI+for+25k%2B+daily+chats;30%2C000%2B+downloads+on+an+open-source+PyPI+library;Eminem+on+repeat+while+I+debug" alt="Typing animation: what I do" /></a>
+<a href="https://github.com/GauriSP10"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=48&lines=I+build+ML+systems+that+survive+production;80%25+faster+APIs.+327%2C000%2B+records+migrated%2C+zero+loss;Conversational+AI+for+25k%2B+daily+chats;30%2C000%2B+downloads+on+an+open-source+PyPI+library" alt="Typing animation: what I do" /></a>
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-gprabhakar1820%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gprabhakar1820@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gauri--prabhakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gauri-prabhakar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-gauri--prabhakar.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://gauri-prabhakar.vercel.app)
-[![PyPI](https://img.shields.io/badge/PyPI-streamlit--login--auth--ui-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/streamlit-login-auth-ui/)
-![Boston](https://img.shields.io/badge/Boston%2C_MA-open_to_full--time-22D3EE?style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gprabhakar1820@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gauri-prabhakar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://gauri-prabhakar.vercel.app)
+[![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/streamlit-login-auth-ui/)
+
+<sub>Boston, MA &nbsp;·&nbsp; open to full-time roles after May 2027</sub>
 
 </div>
 
@@ -21,37 +22,61 @@
 - Master of Science in **Artificial Intelligence** at **Northeastern University** (Khoury), graduating **May 2027**.
 - **3+ years** of production ML and backend work: conversational AI, recommendation systems, and .NET APIs at scale.
 - Software developer on the app team at **Northeastern Electric Racing**, working on **Argos**, the telemetry platform for the race car.
-- Supervisor at the EXP Makerspace and NLP Teaching Assistant at Northeastern.
+- **Supervisor at the EXP Makerspace** (3D printers, laser cutters, woodworking tools and the Risograph printer) and **NLP Teaching Assistant** at Northeastern.
 - I like systems that are measured, tested and honest about what they can do. If a number is in this README, I measured it.
 
 ## Impact in numbers
 
-| | | |
-|:--|:--|:--|
-| **80%** faster API responses<br/><sub>.NET + MongoDB aggregation pipelines at Schlumberger</sub> | **80+** APIs owned<br/><sub>and **6 engineers** mentored</sub> | **327,000+** records migrated<br/><sub>zero downtime, zero data loss</sub> |
-| **50+** downstream consumers unblocked<br/><sub>by one reusable gateway fix</sub> | **25k+** daily conversations<br/><sub>conversational AI for a wellness platform (AYU)</sub> | **+30%** session retention, **-40%** response latency<br/><sub>same AYU system</sub> |
-| **30,000+** downloads<br/><sub>my open-source Streamlit login library on PyPI, acknowledged by the Streamlit team</sub> | **85%** fewer cross-team bottlenecks<br/><sub>internal Streamlit tool at iSchoolConnect</sub> | **+18%** recommendation accuracy<br/><sub>feature engineering across student profiles</sub> |
-| **87%** accuracy<br/><sub>identifying DQN, PPO and A2C from agent behavior alone</sub> | **26%** shorter makespan<br/><sub>multi-agent RL GPU scheduler vs a Kubernetes baseline</sub> | **78%** signature retention after quantization<br/><sub>cryptographic fingerprinting for SDXL and Llama</sub> |
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><b>80%</b><br/>faster API responses<br/><sub>Schlumberger, .NET + MongoDB</sub></td>
+<td align="center" valign="top" width="33%"><b>80+</b><br/>APIs owned<br/><sub>and 6 engineers mentored</sub></td>
+<td align="center" valign="top" width="33%"><b>327,000+</b><br/>records migrated<br/><sub>zero downtime, zero data loss</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><b>50+</b><br/>downstream consumers unblocked<br/><sub>by one reusable gateway fix</sub></td>
+<td align="center" valign="top"><b>25k+</b><br/>daily AI conversations<br/><sub>wellness platform (AYU)</sub></td>
+<td align="center" valign="top"><b>+30% / -40%</b><br/>session retention / latency<br/><sub>same AYU system</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><b>30,000+</b><br/>downloads on PyPI<br/><sub>my open-source Streamlit library</sub></td>
+<td align="center" valign="top"><b>85%</b><br/>fewer cross-team bottlenecks<br/><sub>iSchoolConnect Streamlit tool</sub></td>
+<td align="center" valign="top"><b>+18%</b><br/>recommendation accuracy<br/><sub>student profile features</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><b>87%</b><br/>accuracy classifying RL agents<br/><sub>DQN, PPO, A2C from behavior alone</sub></td>
+<td align="center" valign="top"><b>26%</b><br/>shorter makespan<br/><sub>multi-agent RL GPU scheduler</sub></td>
+<td align="center" valign="top"><b>78%</b><br/>signature retention<br/><sub>after quantization (SDXL, Llama)</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><b>100+</b><br/>patrons supported weekly<br/><sub>EXP Makerspace supervisor</sub></td>
+<td align="center" valign="top"><b>50+</b><br/>graduate students supported<br/><sub>CS6120 NLP teaching assistant</sub></td>
+<td align="center" valign="top"><b>8+</b><br/>equipment categories supervised<br/><sub>incl. 3D printers and the Riso</sub></td>
+</tr>
+</table>
 
 ## Where I've worked
 
-| When | Role | What I did |
-|:--|:--|:--|
-| May 2026 - now | **Supervisor, EXP Makerspace**, Northeastern University | Supervisor role, plus NLP Teaching Assistant (May - Aug 2026) |
-| 2026 | **Northeastern Electric Racing**, app software team | Argos telemetry, an Animation Debugger that lets coding agents verify UI animations, a redesigned car command page |
-| Oct 2024 - Jun 2025 | **ML Engineer, AYU** | LLM prompt design, NLP pipelines and async FastAPI serving for a wellness chatbot |
-| Sep 2022 - Sep 2024 | **Software Engineer, Schlumberger (SLB)** | .NET and MongoDB APIs, APIGEE gateway, RabbitMQ and Service Bus resilience, a RAG chatbot |
-| Feb 2022 - Aug 2022 | **ML Engineer, iSchoolConnect** | Recommendation system, data pipelines, student tooling |
+<table>
+<tr><th align="left" width="17%">When</th><th align="left" width="28%">Role</th><th align="left" width="55%">What I did</th></tr>
+<tr><td valign="top">May 2026 - now</td><td valign="top"><b>Supervisor</b><br/>EXP Makerspace, Northeastern</td><td valign="top">Operate and supervise 8+ equipment categories, including 3D printers, laser cutters, woodworking tools and the Risograph printer, supporting 100+ patrons weekly.</td></tr>
+<tr><td valign="top">May - Aug 2026</td><td valign="top"><b>NLP Teaching Assistant</b><br/>Northeastern University</td><td valign="top">Led lab sessions, office hours and grading for CS6120 NLP, supporting 50+ graduate students.</td></tr>
+<tr><td valign="top">2026</td><td valign="top"><b>App software team</b><br/>Northeastern Electric Racing</td><td valign="top">Argos telemetry, an Animation Debugger that lets coding agents verify UI animations, and a redesigned car command page.</td></tr>
+<tr><td valign="top">Oct 2024 - Jun 2025</td><td valign="top"><b>ML Engineer</b><br/>AYU</td><td valign="top">LLM prompt design, NLP pipelines and async FastAPI serving for a wellness chatbot.</td></tr>
+<tr><td valign="top">Sep 2022 - Sep 2024</td><td valign="top"><b>Software Engineer</b><br/>Schlumberger (SLB)</td><td valign="top">.NET and MongoDB APIs, an APIGEE gateway, RabbitMQ and Service Bus resilience, and a RAG chatbot.</td></tr>
+<tr><td valign="top">Feb - Aug 2022</td><td valign="top"><b>ML Engineer</b><br/>iSchoolConnect</td><td valign="top">A recommendation system, data pipelines and student tooling.</td></tr>
+</table>
 
 ## Featured projects
 
-| Project | What it is | Stack |
-|:--|:--|:--|
-| [**Guesstimate**](https://github.com/GauriSP10/guesstimate) | A Chrome extension that trains Fermi estimation. Answers are computed by code, never by an LLM, and AI-written questions are checked by schema and unit analysis before you see them. | TypeScript, Chrome MV3, Groq, Cloudflare Workers |
-| **GPU Scheduler with Multi-Agent RL** | MAPPO agents schedule GPU workloads with a shared critic. 26% lower makespan than a Kubernetes baseline. | Ray RLlib, MAPPO, CUDA, Kubernetes |
-| **Cryptographic Model Fingerprinting** | Signatures embedded in SDXL and Llama weights to trace AI content. Survived 3 of 5 CleverHans attack types. | PyTorch, SDXL, Llama |
-| **Identifying RL Algorithms from Behavior** | Classifies the algorithm from trajectories alone, no weights or logs. 87% accuracy across 5 environments. | Stable-Baselines3, scikit-learn, SHAP |
-| **Streamlit Login/Sign-Up UI** | Open-source auth library for Streamlit apps. 30,000+ downloads. | Python, JWT, PyPI |
+<table>
+<tr><th align="left" width="24%">Project</th><th align="left" width="52%">What it is</th><th align="left" width="24%">Stack</th></tr>
+<tr><td valign="top"><a href="https://github.com/GauriSP10/guesstimate"><b>Guesstimate</b></a></td><td valign="top">A Chrome extension that trains Fermi estimation. Answers are computed by code, never by an LLM, and AI-written questions are checked by schema and unit analysis before you see them.</td><td valign="top">TypeScript, Chrome MV3, Groq, Cloudflare Workers</td></tr>
+<tr><td valign="top"><b>GPU Scheduler with Multi-Agent RL</b></td><td valign="top">MAPPO agents schedule GPU workloads with a shared critic. 26% lower makespan than a Kubernetes baseline.</td><td valign="top">Ray RLlib, MAPPO, CUDA, Kubernetes</td></tr>
+<tr><td valign="top"><b>Cryptographic Model Fingerprinting</b></td><td valign="top">Signatures embedded in SDXL and Llama weights to trace AI content. Survived 3 of 5 CleverHans attack types.</td><td valign="top">PyTorch, SDXL, Llama</td></tr>
+<tr><td valign="top"><b>Identifying RL Algorithms from Behavior</b></td><td valign="top">Classifies the algorithm from trajectories alone, no weights or logs. 87% accuracy across 5 environments.</td><td valign="top">Stable-Baselines3, scikit-learn, SHAP</td></tr>
+<tr><td valign="top"><a href="https://pypi.org/project/streamlit-login-auth-ui/"><b>Streamlit Login/Sign-Up UI</b></a></td><td valign="top">Open-source auth library for Streamlit apps, acknowledged by the Streamlit team. 30,000+ downloads.</td><td valign="top">Python, JWT, PyPI</td></tr>
+</table>
 
 ## Toolbox
 
@@ -82,6 +107,8 @@
 <div align="center">
 
 <img src="assets/equalizer.svg" alt="Now playing: Eminem" width="100%"/>
+
+[![Play Eminem on Spotify](https://img.shields.io/badge/Press_play-Eminem_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Eminem)
 
 </div>
 
