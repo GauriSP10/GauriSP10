@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
+  <title id="t">Gauri Prabhakar</title>
+  <desc id="d">Animated banner: Gauri Prabhakar, AI engineer, with moving sound waves.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#1b1140"/>
+      <stop offset="1" stop-color="#3b0f5c"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" x2="1">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" x2="1">
+      <stop offset="0" stop-color="#f472b6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="260" rx="18"/></clipPath>
+    <style>
+      .name { font: 800 54px 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#ink); animation: rise 1.2s ease-out both; }
+      .role { font: 500 22px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c4b5fd; animation: rise 1.2s .35s ease-out both; }
+      .tag  { font: 400 16px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94a3b8; animation: rise 1.2s .7s ease-out both; }
+      .star { fill: #fff; animation: twinkle 3s ease-in-out infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .95; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <circle class="star" cx="80"  cy="40"  r="1.6" style="animation-delay:0s"/>
+    <circle class="star" cx="210" cy="95"  r="1.2" style="animation-delay:.8s"/>
+    <circle class="star" cx="420" cy="30"  r="1.8" style="animation-delay:1.6s"/>
+    <circle class="star" cx="660" cy="60"  r="1.3" style="animation-delay:.4s"/>
+    <circle class="star" cx="860" cy="35"  r="1.7" style="animation-delay:2.1s"/>
+    <circle class="star" cx="940" cy="110" r="1.2" style="animation-delay:1.1s"/>
+    <!-- two sound waves that drift sideways forever -->
+    <g>
+      <path fill="url(#wave2)" d="M-1000 190 C -850 150, -700 230, -500 190 S -150 150, 0 190 S 350 230, 500 190 S 850 150, 1000 190 S 1350 230, 1500 190 S 1850 150, 2000 190 V260 H-1000 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="1000 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+      <path fill="url(#wave1)" d="M-1000 215 C -850 185, -700 245, -500 215 S -150 185, 0 215 S 350 245, 500 215 S 850 185, 1000 215 S 1350 245, 1500 215 S 1850 185, 2000 215 V260 H-1000 Z">
+        <animateTransform attributeName="transform" type="translate" from="1000 0" to="0 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text class="name" x="60" y="108">Hi, I'm Gauri</text>
+    <text class="role" x="62" y="148">AI engineer  ·  MS in AI @ Northeastern  ·  Boston</text>
+    <text class="tag"  x="62" y="178">Production ML, backend systems and developer tools. Rap on repeat while I ship.</text>
+  </g>
+</svg>
