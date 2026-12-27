@@ -2,7 +2,7 @@
 import pathlib
 
 ASSETS = pathlib.Path(__file__).resolve().parent.parent / "assets"
-SECTIONS = [("about", "01", "ABOUT"), ("impact", "02", "IMPACT"), ("projects", "03", "PROJECTS"), ("toolbox", "04", "TOOLBOX"), ("contributions", "05", "CONTRIBUTIONS"), ("contact", "06", "LET'S TALK")]
+SECTIONS = [("about", "01", "ABOUT"), ("impact", "02", "IMPACT"), ("projects", "03", "PROJECTS"), ("toolbox", "04", "TOOLBOX"), ("contact", "05", "LET'S TALK")]
 W, CH, SP = 900, 8.0, 3.0
 for key, num, label in SECTIONS:
     x2 = 8 + len(num) * (CH + SP) + 12

@@ -72,16 +72,8 @@
 
 <sub>Also: Ray RLlib, LangChain, HuggingFace, CUDA, RabbitMQ, Apigee, Pinecone, Streamlit, Playwright, Vitest.</sub>
 
-<img src="assets/sec-contributions.svg" alt="Contributions" width="100%"/>
-
-<div align="right"><img src="assets/dog.gif" alt="A happy dog" width="120"/></div>
-
-<img src="assets/contrib.svg" alt="GitHub contribution graph" width="86%"/>
-
-<br clear="all"/>
-
 <img src="assets/sec-contact.svg" alt="Let's talk" width="100%"/>
 
 Open to full-time roles in **AI engineering, backend and applied ML** starting May 2027. The fastest way to reach me is **email**: [gprabhakar1820@gmail.com](mailto:gprabhakar1820@gmail.com). [LinkedIn](https://linkedin.com/in/gauri-prabhakar) works too.
 
-<sub>Owl and dog animations from [LottieFiles](https://lottiefiles.com) (Lottie Simple License).</sub>
+<sub>Owl animation from [LottieFiles](https://lottiefiles.com) (Lottie Simple License).</sub>

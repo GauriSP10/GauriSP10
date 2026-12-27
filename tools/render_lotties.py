@@ -32,7 +32,11 @@ def page_for(body, scripts):
 
 
 def gif(path, frames, fps):
-    pal = frames[0].quantize(colors=96, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    picks = [frames[i * len(frames) // 4] for i in range(4)]  # a palette built from several frames, so every colour of the animation is covered
+    sheet = Image.new("RGB", (picks[0].width, picks[0].height * 4))
+    for k, im in enumerate(picks):
+        sheet.paste(im, (0, k * im.height))
+    pal = sheet.quantize(colors=200, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     out = [f.quantize(palette=pal, dither=Image.Dither.NONE) for f in frames]
     out[0].save(path, save_all=True, append_images=out[1:], duration=round(1000 / fps), loop=0, optimize=True, disposal=1)
     print("wrote", path, path.stat().st_size // 1024, "KB,", len(frames), "frames")
@@ -45,7 +49,7 @@ def load(name, data, box):
 with sync_playwright() as p:
     browser = p.chromium.launch()
     # header: intro text and the waving owl on the right
-    page = browser.new_page(viewport={"width": W, "height": H})
+    page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=2)  # 2x so the text stays sharp when GitHub scales the GIF
     body = f"""<div id="stage" style="width:{W}px;height:{H}px"><div class="lot" id="owl" style="right:40px;top:2px;width:206px;height:206px"></div>
 <h1 class="t hi">Hi, I'm Gauri</h1><h2 class="t role">ML Engineer</h2><p class="t tag">I build intelligent systems; and occasionally break them to understand why.</p></div>"""
     page.set_content(page_for(body, load("owl", OWL, "owl")))
