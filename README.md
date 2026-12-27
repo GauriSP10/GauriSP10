@@ -9,7 +9,7 @@
 
 ---
 
-## About me
+<img src="assets/sec-about.svg" alt="About" width="100%"/>
 
 - Master of Science in **Artificial Intelligence** at **Northeastern University** (Khoury), graduating **May 2027**.
 - **3+ years** of production ML and backend work: conversational AI, recommendation systems, and .NET APIs at scale.
@@ -17,7 +17,7 @@
 - **Supervisor at the EXP Makerspace** (3D printers, laser cutters, woodworking tools and the Risograph printer) and **NLP Teaching Assistant** at Northeastern.
 - I like systems that are measured, tested and honest about what they can do. If a number is in this README, I measured it.
 
-## Impact in numbers
+<img src="assets/sec-impact.svg" alt="Impact" width="100%"/>
 
 <table>
 <tr>
@@ -47,7 +47,7 @@
 </tr>
 </table>
 
-## Featured projects
+<img src="assets/sec-projects.svg" alt="Projects" width="100%"/>
 
 <table>
 <tr><th align="left" width="24%">Project</th><th align="left" width="52%">What it is</th><th align="left" width="24%">Stack</th></tr>
@@ -62,7 +62,7 @@
 <tr><td valign="top"><b>Algorithm Visualizer</b></td><td valign="top">Dependency-free desktop app that animates classic algorithms. Research published in IEEE.</td><td valign="top">Python, tkinter, pygame</td></tr>
 </table>
 
-## Toolbox
+<img src="assets/sec-toolbox.svg" alt="Toolbox" width="100%"/>
 
 <div align="center">
 
@@ -72,12 +72,16 @@
 
 <sub>Also: Ray RLlib, LangChain, HuggingFace, CUDA, RabbitMQ, Apigee, Pinecone, Streamlit, Playwright, Vitest.</sub>
 
-## Contributions
+<img src="assets/sec-contributions.svg" alt="Contributions" width="100%"/>
+
+<div align="right"><img src="assets/dog.gif" alt="A happy dog" width="120"/></div>
 
 <img src="assets/contrib.svg" alt="GitHub contribution graph" width="86%"/>
 
 <br clear="all"/>
 
-## Let's talk
+<img src="assets/sec-contact.svg" alt="Let's talk" width="100%"/>
 
 Open to full-time roles in **AI engineering, backend and applied ML** starting May 2027. The fastest way to reach me is **email**: [gprabhakar1820@gmail.com](mailto:gprabhakar1820@gmail.com). [LinkedIn](https://linkedin.com/in/gauri-prabhakar) works too.
+
+<sub>Owl and dog animations from [LottieFiles](https://lottiefiles.com) (Lottie Simple License).</sub>
