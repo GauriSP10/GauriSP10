@@ -1,11 +1,11 @@
 <img src="assets/header.gif" alt="Hi, I'm Gauri. ML Engineer. I build intelligent systems; and occasionally break them to understand why." width="100%"/>
 
-<a href="mailto:gprabhakar1820@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Email"/></a>&nbsp;&nbsp;
-<a href="https://linkedin.com/in/gauri-prabhakar"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="https://gauri-prabhakar.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="44" alt="Portfolio"/></a>&nbsp;&nbsp;
-<a href="https://pypi.org/project/streamlit-login-auth-ui/"><img src="assets/pypi.svg" width="40" height="40" alt="PyPI"/></a>
+<a href="mailto:gprabhakar1820@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"/></a>
+<a href="https://linkedin.com/in/gauri-prabhakar"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"/></a>
+<a href="https://gauri-prabhakar.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"/></a>
+<a href="https://pypi.org/project/streamlit-login-auth-ui/"><img src="assets/btn-pypi.svg" height="42" alt="PyPI"/></a>
 
-<sub>Boston, MA &nbsp;·&nbsp; open to full-time roles after May 2027</sub>
+<sub>Boston, MA &nbsp;·&nbsp; open to full-time roles starting May 2027</sub>
 
 ---
 
@@ -74,12 +74,10 @@
 
 ## Contributions
 
-<img src="assets/dog.svg" alt="A small dog wagging its tail" width="130" align="right"/>
-
 <img src="assets/contrib.svg" alt="GitHub contribution graph" width="86%"/>
 
 <br clear="all"/>
 
 ## Let's talk
 
-Open to full-time roles in **AI engineering, backend and applied ML** starting after May 2027. The fastest way to reach me is **email**: [gprabhakar1820@gmail.com](mailto:gprabhakar1820@gmail.com). [LinkedIn](https://linkedin.com/in/gauri-prabhakar) works too.
+Open to full-time roles in **AI engineering, backend and applied ML** starting May 2027. The fastest way to reach me is **email**: [gprabhakar1820@gmail.com](mailto:gprabhakar1820@gmail.com). [LinkedIn](https://linkedin.com/in/gauri-prabhakar) works too.

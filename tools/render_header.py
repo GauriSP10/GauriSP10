@@ -16,8 +16,8 @@ FRAMES, FPS, W, H = DATA["op"], DATA["fr"], DATA["w"], DATA["h"]
 PAGE = f"""<!doctype html><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Space+Mono:wght@400;700&display=block">
 <style>
-html,body{{margin:0;background:#100c18}}
-#stage{{position:relative;width:{W}px;height:{H}px;overflow:hidden;background:#100c18;font-family:'DM Sans','Segoe UI',Helvetica,Arial,sans-serif}}
+html,body{{margin:0;background:#0d1117}}
+#stage{{position:relative;width:{W}px;height:{H}px;overflow:hidden;background:#0d1117;font-family:'DM Sans','Segoe UI',Helvetica,Arial,sans-serif}}
 #anim{{position:absolute;inset:0}}
 .t{{position:absolute;left:42px;margin:0}}
 .hi{{top:14px;font-weight:700;font-size:62px;letter-spacing:-1px;line-height:1.1;color:#fff}}
