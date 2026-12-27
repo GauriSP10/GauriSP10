@@ -67,8 +67,9 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GauriSP10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauriSP10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img src="https://img.shields.io/github/followers/GauriSP10?style=for-the-badge&logo=github&color=7C3AED&labelColor=0d1117" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/GauriSP10/guesstimate?style=for-the-badge&logo=github&color=22D3EE&labelColor=0d1117&label=Guesstimate%20stars" alt="Guesstimate stars" />
+<img src="https://img.shields.io/pypi/dm/streamlit-login-auth-ui?style=for-the-badge&logo=pypi&logoColor=white&color=F472B6&labelColor=0d1117&label=PyPI%20downloads%2Fmonth" alt="PyPI downloads per month" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=GauriSP10&theme=tokyonight&hide_border=true&background=0d1117" alt="Contribution streak" />
 
