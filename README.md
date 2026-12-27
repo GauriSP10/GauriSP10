@@ -13,7 +13,7 @@
 
 - Master of Science in **Artificial Intelligence** at **Northeastern University** (Khoury), graduating **May 2027**.
 - **3+ years** of production ML and backend work: conversational AI, recommendation systems, and .NET APIs at scale.
-- Software developer on the app team at **Northeastern Electric Racing**, working on **Argos**, the telemetry platform for the race car.
+- Software developer on the app team at **Northeastern Electric Racing (FSAE)**, working on **Argos**, the telemetry platform for the race car.
 - **Supervisor at the EXP Makerspace** (3D printers, laser cutters, woodworking tools and the Risograph printer) and **NLP Teaching Assistant** at Northeastern.
 - I like systems that are measured, tested and honest about what they can do. If a number is in this README, I measured it.
 
